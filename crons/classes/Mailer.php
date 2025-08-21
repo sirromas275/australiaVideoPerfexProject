@@ -62,12 +62,12 @@ class Mailer
         $list = "";
         $imgPath = self::LOGO_PATH;
 
-        $list .= "<html>";
+        $list .= "<html lang='en'>";
         $list .= "<body>";
 
         $list .= "<table>";
         $list .= "<tr>";
-        $list .= "<td style='text-align: center'><img src='$imgPath'></td>";
+        $list .= "<td style='text-align: center'><img alt='logo' src='$imgPath'></td>";
         $list .= "</tr>";
 
         return $list;
@@ -127,7 +127,7 @@ class Mailer
                 $status = false;
                 var_dump($mail);
             } else {
-                echo "<br>Email is sent to theses recipients:<pre>";
+                echo "<br>Email is sent to these recipients:<pre>";
                 print_r($recipients);
                 echo "</pre><br>";
                 $status = true;
